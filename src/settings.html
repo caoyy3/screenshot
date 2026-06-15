@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snap Save 设置</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="settings-page">
+    <main class="settings-shell">
+      <header>
+        <h1>Snap Save</h1>
+        <p>轻量截图，确认后自动保存。</p>
+      </header>
+
+      <section class="field">
+        <label for="saveDir">默认保存位置</label>
+        <div class="row">
+          <input id="saveDir" type="text" readonly />
+          <button id="chooseDir" type="button">选择</button>
+        </div>
+      </section>
+
+      <section class="field">
+        <label for="hotkey">截图快捷键</label>
+        <div class="row hotkey-row">
+          <input id="hotkey" type="text" readonly spellcheck="false" />
+          <button id="recordHotkey" type="button">录制</button>
+        </div>
+      </section>
+
+      <section class="switch-row">
+        <div>
+          <strong>开机自启动</strong>
+          <span>登录系统后自动在后台运行。</span>
+        </div>
+        <label class="switch">
+          <input id="autoStart" type="checkbox" />
+          <span></span>
+        </label>
+      </section>
+
+      <section id="permissionPanel" class="permission-panel" hidden>
+        <div>
+          <strong>屏幕录制权限</strong>
+          <span id="permissionStatus">正在检查...</span>
+        </div>
+        <button id="openPermission" type="button">打开系统设置</button>
+      </section>
+
+      <footer>
+        <p id="status"></p>
+        <button id="save" type="button">保存设置</button>
+      </footer>
+    </main>
+    <script src="./hotkey-map.js"></script>
+    <script src="./settings.js"></script>
+  </body>
+</html>

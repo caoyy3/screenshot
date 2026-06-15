@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>截图</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="capture-page">
+    <canvas id="canvas"></canvas>
+    <div id="selection" hidden>
+      <div class="capture-toolbar" aria-label="截图操作">
+        <button id="cancel" class="capture-action cancel-action" title="取消截图" type="button" aria-label="取消截图">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"></path>
+          </svg>
+        </button>
+        <button id="confirm" class="capture-action confirm-action" title="确认保存" type="button" aria-label="确认保存">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12.5l4.2 4.2L19 7"></path>
+          </svg>
+        </button>
+      </div>
+      <span class="handle nw" data-handle="nw"></span>
+      <span class="handle ne" data-handle="ne"></span>
+      <span class="handle sw" data-handle="sw"></span>
+      <span class="handle se" data-handle="se"></span>
+      <span class="handle n" data-handle="n"></span>
+      <span class="handle s" data-handle="s"></span>
+      <span class="handle w" data-handle="w"></span>
+      <span class="handle e" data-handle="e"></span>
+    </div>
+    <script src="./overlay.js"></script>
+  </body>
+</html>
